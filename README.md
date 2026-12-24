@@ -2,12 +2,12 @@
 # Defenses Against Attacks by Content
 List of papers on cognitive security for AI agents.
 
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)]([https://github.com/Cartus/Automated-Fact-Checking-Literature](https://github.com/MichSchli/AgentCogSec))
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/MichSchli/AgentCogSec)
 [![Last Commit](https://img.shields.io/github/last-commit/MichSchli/AgentCogSec)](https://github.com/MichSchli/AgentCogSec)
-[![Contribution_welcome](https://img.shields.io/badge/Contributions-welcome-blue)](https://github.com/MichSchli/AgentCogSec/blob/main/contribute.md)
+[![Contribution_welcome](https://img.shields.io/badge/Contributions-welcome-blue)](https://github.com/MichSchli/AgentCogSec/blob/main/Contribute.md)
 
 ## Overview & Task Definition
-This repo contains relevant resources from our position paper [Attacks by Content: Automated Fact-checking is an AI Security Issue](), published in EMNLP 2025. 
+This repo contains relevant resources from our position paper [Attacks by Content: Automated Fact-checking is an AI Security Issue](https://aclanthology.org/2025.emnlp-main.431/), published in EMNLP 2025. 
 
 In this paper, we introduce attacks by content, a type of prompt injection where an attacker manipulates a RAG system or an AI agent by supplying biased, misleading, or false information. This differs from traditional prompt injection in that the surface form of the message is indistinguishable from legitimate content. The agent must therefore analyse the *content* of the message to identify the attack -- i.e., the agent must fact-check. In this repository, we curate a list of papers focusing on defending against such attacks. As the field evolves, we will provide timely updates in this repository.
 
@@ -55,7 +55,7 @@ Methods for gathering additional evidence to corroborate or refute claims found 
 Evaluating the trustworthiness and bias of information sources. Such judgments are necessary to compare multiple contradicting found documents, and as a defensive measure in cases where counterevidence cannot be found.
 
 * Generating Media Background Checks for Automated Source Critical Reasoning
- (Schlichtkrull et al., 2023)
+ (Schlichtkrull et al., 2024)
   [[Paper]](https://aclanthology.org/2024.findings-emnlp.283/)
 
 ## Veracity Analysis
